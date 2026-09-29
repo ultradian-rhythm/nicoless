@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="robots" content="">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="">
+
+		<link rel="alternate" type="application/rss+xml" title="RSS" href="https://nicoless.de/rss.xml">
+
+		<title>About / Nico Less</title>
+
+		<link rel="stylesheet" href="/template/fonts/roboto-v20-latin/loader.css">
+		<link rel="stylesheet" href="/template/fonts/crete-round-v15-latin/loader.css">
+
+		<link rel="stylesheet" href="/template/standards.css">
+		<link rel="stylesheet" href="/template/main.css">
+		<link rel="stylesheet" href="/template/modules.css">
+		<link rel="stylesheet" href="/template/mobile.css">
+
+		<script defer src="https://cloud.umami.is/script.js" data-website-id="b5aaadf3-7a4e-45da-876c-99092cf6ff5b"></script>		 
+		<script defer src="/template/pagemap.js"></script>
+	</head>
+
+	<body class="">
+		<header>
+			<button>
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+					<path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/>
+				</svg>
+			</button>
+			
+			<nav>
+				<div id="name" class="margin-bottom">
+					<a class="no-decoration" href="/"><strong>Nico Less</strong></a>
+				</div>
+
+				<div class="text-context"><a class="no-decoration" href="/info/about">About</a></div>
+
+				<div class="margin-bottom text-smaller text-italic">
+					I’m Nicolas and I make kind of quiet music. [<a href="/info/about">…</a>]
+				</div>
+
+				<div class="text-context"><a class="no-decoration" href="/releases">Releases</a></div>
+
+				<ul>
+					<li><a href="/releases/still">Still</a> / 2023</li>
+					<li><a href="/releases/moving">Moving</a> / 2025</li>
+				</ul>
+				
+				
+
+				<ul class="meta">
+					<li><a href="https://nicoless.bandcamp.com/contact?b=4146593495" target="_blank" data-umami-event="Contact">Contact</a></li>
+					<li><a href="/info/imprint">Imprint</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<div class="columns">
+	<div class="cover">
+		<figure>
+			<a href="/./info/about/nico-less.webp" target="_blank">
+				<img src="/./info/about/nico-less.webp" alt="Nico Less (Portrait)">
+			</a>
+		</figure>
+	</div>
+
+	<div class="description content">
+		<h3>Info</h3>
+
+		<ul class="simple">
+			
+			<li><span class="text-context">Location</span> <span class="typewriter">Germany, Lower Saxony</span></li>
+			<li><span class="text-context">Genres</span> <span class="typewriter">Electronic, Ambient</span></li>
+			
+			
+		</ul>
+	</div>
+</div>
+		</main>
+
+		<script>
+			document.querySelector('header button').addEventListener('click', event => {
+				document.querySelector('header').classList.toggle('active');
+			});
+
+			if (window.location.hostname == 'localhost') {
+				localStorage.setItem('umami.disabled', 1);
+			}
+		</script>
+	</body>
+</html>
