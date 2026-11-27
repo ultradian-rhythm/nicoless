@@ -22,6 +22,11 @@ div.columns > div {
     overflow-y: auto;
 }
 
+div.columns > div {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
 div.columns > div::-webkit-scrollbar {
     display: none;
 }
